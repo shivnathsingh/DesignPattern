@@ -1,4 +1,5 @@
 package StrategyPattern.PathCalculator;
 
-public class PathCalculator {
+public interface PathCalculator {
+        String  pathCalculator(String src,String dst);
 }

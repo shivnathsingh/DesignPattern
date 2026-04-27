@@ -5,17 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8b5e889d-196e-45c6-85e0-c1985c2d764c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Factory/AndroidUIFactory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Factory/IOSUIFactory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Factory/UIFactory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Factory/WindowsUIFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/Client/GooggleMap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculator/PathCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculator/PathCalculatorImp/BikePathCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculator/PathCalculatorImp/CarPathCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculator/PathCalculatorImp/WalkPathCalcultor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculatorFactory/PathObjectFactory.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/FactoryPattern/Button/ButtonInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Button/ButtonInterface.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/FactoryPattern/Client/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Client/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/FactoryPattern/Platform/AndroidPlatform.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Platform/AndroidPlatform.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/FactoryPattern/Platform/IOSPlatform.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Platform/IOSPlatform.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/FactoryPattern/Platform/PlatformInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Platform/PlatformInterface.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/FactoryPattern/Platform/WindowsPlatform.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/FactoryPattern/Platform/WindowsPlatform.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,21 +29,21 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "shivnathsingh"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;shivnathsingh&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/shivnathsingh/DesignPattern.git",
-    "accountId": "2a5cea18-5e50-4605-9b13-1d59b20a5a40"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/shivnathsingh/DesignPattern.git&quot;,
+    &quot;accountId&quot;: &quot;2a5cea18-5e50-4605-9b13-1d59b20a5a40&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="3Ct8kzD5vMkYUwBUbEkvzD5lK0W" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -56,6 +52,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.GooggleMap.executor": "Run",
     "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
@@ -65,7 +62,20 @@
     "run.code.analysis.last.selected.profile": "pProject Default"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.GooggleMap">
+    <configuration name="GooggleMap" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StrategyPattern.Client.GooggleMap" />
+      <module name="DesignPattern" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="StrategyPattern.Client.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="FactoryPattern.Client.Main" />
       <module name="DesignPattern" />
@@ -81,6 +91,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.GooggleMap" />
         <item itemvalue="Application.Main" />
       </list>
     </recent_temporary>
