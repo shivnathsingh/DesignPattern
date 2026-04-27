@@ -5,13 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8b5e889d-196e-45c6-85e0-c1985c2d764c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/Client/GooggleMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculator/PathCalculator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculator/PathCalculatorImp/BikePathCalculator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculator/PathCalculatorImp/CarPathCalculator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculator/PathCalculatorImp/WalkPathCalcultor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculatorFactory/PathObjectFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/StrategyPattern/Client/GooggleMap.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/Client/GooggleMap.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculatorFactory/PathObjectFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/StrategyPattern/PathCalculatorFactory/PathObjectFactory.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,7 +51,7 @@
     "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "abstractfactory",
+    "git-widget-placeholder": "strategypattern",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/Dell/Desktop/ScalerAcademy/CapstoneProject_2024_Batch/DesignPattern/src/main/java/org/example/Main.java",
     "run.code.analysis.last.selected.profile": "pProject Default"
